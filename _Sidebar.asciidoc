@@ -1,16 +1,16 @@
-Hello World Wikwik 😊
+Hello World wikwik 😀
 
 image::https://static.wikia.nocookie.net/ragnarok_gamepedia_en/images/e/e7/RO_SummonerCart.gif/revision/latest?cb=20170327060519[Doram]
+# Wiki Guru
 
 .Materi
 [%collapsible]
 ====
-. link:./MaafBlonada[Masih Mikir]
-. link:./subitem2[inprogress]
+. link:./loading[loading...😂]
+. link:./loading[loading...😂]
 ====
 .Video Tutorial
 [%collapsible]
 ====
 . link:./Video-Tutorial--:-Netbean-and-C[Netbean and C++]
-. link:./subitem4[Masih Mikir]
 ====
