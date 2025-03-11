@@ -3,7 +3,7 @@ Hello World wikwik 😀
 image::https://static.wikia.nocookie.net/ragnarok_gamepedia_en/images/e/e7/RO_SummonerCart.gif/revision/latest?cb=20170327060519[Doram]
 # Wiki Guru
 https://github.com/fuwari-chan/fuwari-chan.github.io/wiki[HOME]
-
+{empty} +
 
 .Materi
 [%collapsible]
