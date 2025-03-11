@@ -1,4 +1,4 @@
-Welcome to the fuwari-chan.github.io wiki!
+<p align="center" ><b>Welcome to the fuwari-chan.github.io wiki!</b></p>
 
 ***
 
