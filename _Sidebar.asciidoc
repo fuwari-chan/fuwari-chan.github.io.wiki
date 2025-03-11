@@ -1,6 +1,13 @@
+++++
+<p align="center" >
 Hello World wikwik 😀
-
-image::https://static.wikia.nocookie.net/ragnarok_gamepedia_en/images/e/e7/RO_SummonerCart.gif/revision/latest?cb=20170327060519[Doram, align="center" ]
+</p>
+++++
+++++
+<p align="center">
+<img src="https://static.wikia.nocookie.net/ragnarok_gamepedia_en/images/e/e7/RO_SummonerCart.gif/revision/latest?cb=20170327060519">
+</p>
+++++
 # Wiki Guru
 https://github.com/fuwari-chan/fuwari-chan.github.io/wiki[HOME]
 [%Hardbreaks]
