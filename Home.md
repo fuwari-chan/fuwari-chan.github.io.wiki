@@ -1,5 +1,7 @@
 Welcome to the fuwari-chan.github.io wiki!
 
-Test Wiki and Video
+***
 
-[![Tutorial Fusion Netbean and C++](https://markdown-videos-api.jorgenkh.no/url?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fapp%3Ddesktop%26v%3DYTL5lveUnSQ)](https://www.youtube.com/watch?app=desktop&v=YTL5lveUnSQ)
+![Its Me](https://imgix.ranker.com/list_img_v2/1624/2601624/original/list-of-wears-hats-anime-characters?auto=format&q=50&fit=crop&fm=pjpg&dpr=2&crop=faces&h=185.86387434554973&w=355)
+
+***
