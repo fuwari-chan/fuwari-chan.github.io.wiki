@@ -16,7 +16,7 @@ https://github.com/fuwari-chan/fuwari-chan.github.io/wiki[HOME]
 .Materi
 [%collapsible]
 ====
-. link:./AsciiDoctot[Sekilas AsciiDoctor]
+. link:./AsciiDoctor[Sekilas AsciiDoctor]
 . link:./loading[loading...😂]
 ====
 .Video Tutorial
