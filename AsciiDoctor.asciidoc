@@ -23,6 +23,13 @@ Tanpa [']
 image:https://markdown-videos-api.jorgenkh.no/youtube/YTL5lveUnSQ.gif?width=320&height=180&duration=500[link=https://www.youtube.com/watch?app=desktop&v=YTL5lveUnSQ]
 endif::[]' 
 
+== - Video Center
+++++ (code tag) 
+<p align="center">
+<img src="https://markdown-videos-api.jorgenkh.no/youtube/YTL5lveUnSQ.gif?width=320&height=180&duration=500" >
+</p>
+++++ (akhiri code) 
+
 Selain Github Akan Render
 
 'ifndef::env-github[]
@@ -57,13 +64,44 @@ ifdef::env-github[]
 image:https://markdown-videos-api.jorgenkh.no/youtube/YTL5lveUnSQ.gif?width=320&height=180&duration=500[link=https://www.youtube.com/watch?app=desktop&v=YTL5lveUnSQ]
 endif::[]
 
+== - Video Center
+++++
+<p align="center" >
+<img src="https://markdown-videos-api.jorgenkh.no/youtube/YTL5lveUnSQ.gif?width=320&height=180&duration=500" >
+</p>
+++++
+== - Tidak Render 1
+[source,ruby]
+----
+'ifndef::env-github[]
+video::rAteGra5-xM[youtube]
+endif::[]' 
+----
+Contoh : (tidak render) 
 ifndef::env-github[]
 video::rAteGra5-xM[youtube]
 endif::[]
 
+== - Tidak Render 2
+[source, ruby]
+----
+video::YTL5lveUnSQ[youtube] 
+----
+Contoh : (Tidak Render) 
 
 video::YTL5lveUnSQ[youtube]
 
+== - Tidak Render 3
+[source, ruby] 
+----
 video::RvRhUHTV_8k[youtube]
+----
+Contoh : (Tidak Render) 
+
+video::RvRhUHTV_8k[youtube
+
+NOTE: Embed terlebih dahulu videonya 
+
+TIP: Markdown Videos
 
 * Referensi : http://asciidoc.org[AsciiDoc]
