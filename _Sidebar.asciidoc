@@ -39,11 +39,17 @@ https://github.com/fuwari-chan/fuwari-chan.github.io/wiki[HOME]
 . link:./3ceam[3CeAm Server]
 . link:./4cram[4CrAm Server]
 * Scripting
+** Rathena
 . link:./rathena[rathena server]
+** HerculesWS
 . link:./hercules[hercules server]
+** IdAthena
 . link:./idathena[idathena server]
+** eAthena
 . link:./eathena[eathena server]
+** 3CeAM
 . link:./3ceam[3CeAm Server]
+** 4CrAm
 . link:./4cram[4CrAm Server]
 ====
 .Ragnarok Resource
