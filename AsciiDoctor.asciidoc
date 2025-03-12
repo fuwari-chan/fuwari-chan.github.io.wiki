@@ -30,4 +30,17 @@ An introduction to http://asciidoc.org[AsciiDoc].
 [source,ruby]
 puts "Hello, World!"
 
+== Embed Video
+ifdef::env-github[]
+image:https://img.youtube.com/vi/rAteGra5-xM/maxresdefault.jpg[link=https://youtu.be/rAteGra5-xM]
+endif::[]
+
+ifndef::env-github[]
+video::rAteGra5-xM[youtube]
+endif::[]
+
+video::YTL5lveUnSQ[youtube]
+
+video::RvRhUHTV_8k[youtube]
+
 * Referensi : http://asciidoc.org[AsciiDoc]
