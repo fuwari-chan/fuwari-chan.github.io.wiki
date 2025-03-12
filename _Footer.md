@@ -1,4 +1,4 @@
-My Github Page : 👉 [Fuwari-Chan](https://short.moe/2ywZKod)
+My Github Page : 👉 [Fuwari-Chan](https://short.moe/CcS8PH6)
 
 Atau : https://fuwari-chan.github.io
 
