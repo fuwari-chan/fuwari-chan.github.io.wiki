@@ -1,7 +1,7 @@
 == - Apa Itu Markdown Video
 ++++
 <p align="justify">
-&nbsp;&nbsp;&nbsp;Layanan Embed Video youtube untuk markdown dan AsciiDoc bersifat Opensource dibuat dengan bahasa pemrograman python, html, javascript, typescript, css dan svalte framework lebih ke javascript atau menggunakan npm, pnpm, (nodejs)
+&nbsp;&nbsp;&nbsp;Layanan Embed Video youtube untuk markdown dan AsciiDoc bersifat Opensource dibuat dengan bahasa pemrograman python, html, javascript, typescript, css dan svalte framework lebih ke javascript atau menggunakan npm, pnpm, (nodejs). 
 </p>
 ++++
 
@@ -9,7 +9,7 @@
 
 &nbsp;&nbsp;&nbsp;Untuk servernya sendiri pun opensource bisa di cek disini : 
 
-https://github.com/Snailedlt/Markdown-Videos?tab=readme-ov-file[Markdown Videos]
+* https://github.com/Snailedlt/Markdown-Videos?tab=readme-ov-file[Markdown Videos]
 
 &nbsp;&nbsp;&nbsp;Untuk Embed Video youtube langsung bisa dicek disini : 
 
