@@ -65,6 +65,14 @@ image:https://markdown-videos-api.jorgenkh.no/youtube/YTL5lveUnSQ.gif?width=320&
 endif::[]
 
 == - Video Center
+[source, ruby] 
+----
+++++
+<p align="center" >
+<img src="https://markdown-videos-api.jorgenkh.no/youtube/YTL5lveUnSQ.gif?width=320&height=180&duration=500" >
+</p>
+++++
+----
 ++++
 <p align="center" >
 <img src="https://markdown-videos-api.jorgenkh.no/youtube/YTL5lveUnSQ.gif?width=320&height=180&duration=500" >
@@ -102,6 +110,6 @@ video::RvRhUHTV_8k[youtube
 
 NOTE: Embed terlebih dahulu videonya 
 
-TIP: Markdown Videos
+TIP: https://markdown-videos.jorgenkh.no/[Markdown Videos]
 
 * Referensi : http://asciidoc.org[AsciiDoc]
