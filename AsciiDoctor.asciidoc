@@ -13,16 +13,38 @@ An introduction to http://asciidoc.org[AsciiDoc]. atau hyperlink
 
 [source,ruby] atau code block
 puts "Hello, World!"
+
+== - Embed Video
+Special Github Only : 
+Tag : ifdef::env-github[] di akhiri tag endif::[]
+Contoh code : 
+Tanpa ['] 
+'ifdef::env-github[]
+image:https://markdown-videos-api.jorgenkh.no/url?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fapp%3Ddesktop%26v%3DYTL5lveUnSQ[link=https://www.youtube.com/watch?app=desktop&v=YTL5lveUnSQ]
+endif::[]' 
+
+Selain Github Akan Render
+
+'ifndef::env-github[]
+video::rAteGra5-xM[youtube]
+endif::[]' 
+
+HTML atau external selain github render
+
+video::YTL5lveUnSQ[youtube]
+
+video::RvRhUHTV_8k[youtube]
+
 ----
 
 Contoh : 
 
-= Hello, AsciiDoc!
+= - Hello, AsciiDoc!
 Doc Writer <doc@example.com>
 
 An introduction to http://asciidoc.org[AsciiDoc].
 
-== First Section
+== - First Section
 
 * item 1
 * item 2
@@ -30,14 +52,15 @@ An introduction to http://asciidoc.org[AsciiDoc].
 [source,ruby]
 puts "Hello, World!"
 
-== Embed Video
+== - Embed Video
 ifdef::env-github[]
-image:https://img.youtube.com/vi/rAteGra5-xM/maxresdefault.jpg[link=https://www.youtube.com/watch?app=desktop&v=YTL5lveUnSQ]
+image:https://markdown-videos-api.jorgenkh.no/url?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fapp%3Ddesktop%26v%3DYTL5lveUnSQ[link=https://www.youtube.com/watch?app=desktop&v=YTL5lveUnSQ]
 endif::[]
 
 ifndef::env-github[]
 video::rAteGra5-xM[youtube]
 endif::[]
+
 
 video::YTL5lveUnSQ[youtube]
 
