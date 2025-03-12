@@ -20,7 +20,7 @@ Tag : ifdef::env-github[] di akhiri tag endif::[]
 Contoh code : 
 Tanpa ['] 
 'ifdef::env-github[]
-image:https://markdown-videos-api.jorgenkh.no/url?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fapp%3Ddesktop%26v%3DYTL5lveUnSQ[link=https://www.youtube.com/watch?app=desktop&v=YTL5lveUnSQ]
+image:https://markdown-videos-api.jorgenkh.no/youtube/YTL5lveUnSQ.gif?width=320&height=180&duration=500[link=https://www.youtube.com/watch?app=desktop&v=YTL5lveUnSQ]
 endif::[]' 
 
 Selain Github Akan Render
