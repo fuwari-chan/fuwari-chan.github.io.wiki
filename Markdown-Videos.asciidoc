@@ -1,6 +1,22 @@
 == - Apa Itu Markdown Video
-Layanan Embed Video youtube untuk markdown dan AsciiDoc bersifat Opensource dibuat dengan bahasa pemrograman python, html, javascript, typescript, css dan svalte framework lebih ke javascript atau menggunakan npm, pnpm, (nodejs)
+&nbsp;&nbsp;&nbsp;Layanan Embed Video youtube untuk markdown dan AsciiDoc bersifat Opensource dibuat dengan bahasa pemrograman python, html, javascript, typescript, css dan svalte framework lebih ke javascript atau menggunakan npm, pnpm, (nodejs)
 
-Untuk servernya sendiri pun opensource bisa di cek disini : 
+== - Source Markdown Video
+&nbsp;&nbsp;&nbsp;Untuk servernya sendiri pun opensource bisa di cek disini : 
 
-MarkdownVideos[https://github.com/Snailedlt/Markdown-Videos?tab=readme-ov-file] 
+https://github.com/Snailedlt/Markdown-Videos?tab=readme-ov-file[Markdown Videos]
+
+&nbsp;&nbsp;&nbsp;Untuk Embed Video youtube langsung bisa dicek disini : 
+
+* https://markdown-videos.jorgenkh.no/[ Markdown Video Static Thumbnail] 
+* https://markdown-videos-api.jorgenkh.no/docs[Markdown Video Dinamic Thumbnail]
+
+== - Tutorial
+&nbsp;&nbsp;&nbsp;Caranya saya kira cukup mudah : 
+* Kalian cari video yang akan kalian embed di youtube
+* Copy Paste URL youtube
+* Klik salah satu link diatas kemudian copy paste link youtube dan berikan nama tunggu hingga proses selesai 
+* Copy Paste URL dari Link Markdown di wesite kamu (khusus di github) 
+
+
+
