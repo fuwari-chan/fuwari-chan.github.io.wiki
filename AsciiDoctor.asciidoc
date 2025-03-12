@@ -26,8 +26,8 @@ endif::[]'
 == - Video Center
 ++++ (code tag) 
 <p align="center">
-<img src="https://markdown-videos-api.jorgenkh.no/youtube/YTL5lveUnSQ.gif?width=320&height=180&duration=500" >
-</p>
+<a hrep src="https://www.youtube.com/watch?app=desktop&v=YTL5lveUnSQ" ><img src="https://markdown-videos-api.jorgenkh.no/youtube/YTL5lveUnSQ.gif?width=320&height=180&duration=500" >
+</p></a>
 ++++ (akhiri code) 
 
 Selain Github Akan Render
