@@ -1,0 +1,6 @@
+== - Apa Itu Markdown Video
+Layanan Embed Video youtube untuk markdown dan AsciiDoc bersifat Opensource dibuat dengan bahasa pemrograman python, html, javascript, typescript, css dan svalte framework lebih ke javascript atau menggunakan npm, pnpm, (nodejs)
+
+Untuk servernya sendiri pun opensource bisa di cek disini : 
+
+MarkdownVideos[https://github.com/Snailedlt/Markdown-Videos?tab=readme-ov-file] 
