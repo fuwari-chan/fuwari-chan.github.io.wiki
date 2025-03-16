@@ -1,4 +1,4 @@
-# Membuat Server RAthena
+## Membuat Server RAthena
 
 * Apa itu rAthena ?
 
@@ -7,3 +7,40 @@
 &nbsp;&nbsp;rAthena adalah proyek sumber terbuka yang meniru Server Ragnarok Online. Proyek ini ditulis dalam bahasa pemrograman C++ dan dikontrol versinya melalui Git. rAthena berjalan pada sebagian besar Sistem Operasi yang umum. Untuk daftar lengkapnya, silakan lihat Persyaratan Sistem.
 </p>
 ++++
+
+## Installasi
+
+++++
+<p align="justify" >
+&nbsp;&nbsp; Untuk server rAthena sendiri suport dibeberapa system operasi sebagai berikut :
+</p>
+++++
+
+* Linux 
+
+. Ubuntu
+
+. Debian
+
+. Alpine
+
+. FreeBSD
+
+* Windows 
+
+. XP Sp3 
+
+. Windows 7 
+
+. Windows 8
+
+. Windows 10
+
+. Windows 11
+
+NB :
+
+* System Operasi di atas berdasarkan Informasi yang admin dapatkan! Next bisa admin tambahkan! 
+* Suport Arch i683,Amd64,arm64, informasi ini berdasarkan pengalaman admin pernah menginstall server!!! 
+
+
