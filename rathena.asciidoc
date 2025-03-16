@@ -43,4 +43,62 @@ NB :
 * System Operasi di atas berdasarkan Informasi yang admin dapatkan! Next bisa admin tambahkan! 
 * Suport Arch i683,Amd64,arm64, informasi ini berdasarkan pengalaman admin pernah menginstall server!!! 
 
+## Membuat Server RAthena Di Ubuntu
+
+NB:
+
+----
+Tetunya teman-teman harus menguasai system operasi linux ubuntu terlebih dahulu sebagai basic utamanya! 
+----
+
+### Options Membuat User di ubuntu
+
+----
+
+adduser rathena
+usermod -aG sudo rathena
+
+----
+
+### Persyaratan Menginstall rAthena di ubuntu
+
+. Login user ubuntu
+. Update system terlebih dahulu
+
+----
+
+sudo apt update && apt upgrade - y
+
+----
+
+++++
+<p align="justify" >
+&nbsp;&nbsp;Instal paket-paket yang diperlukan untuk mengkompilasi kode sumber/source code C++ dan paket lain yang menjadi sandaran rAthena.
+</p>
+++++
+
+----
+sudo apt install build-essential zlib1g-dev libpcre3-dev -y
+----
+
+Untuk mengecek versi gcc bisa menggunakan command berikut:
+
+----
+gcc -v
+----
+
+Paket build-essential menginstal GCC 11.2.0 pada saat panduan ini ditulis.
+
+### Install MariaDB server and development libraries
+
+++++
+<p align="justify" >
+&nbsp;&nbsp;Jika teman-teman belum menginstal MySQL atau MariaDB, bisa menginstal MariaDB diubuntu. Setelah menginstal server MariaDB, instal file header dan pustakannya atau library mysqlnya.
+</p>
+++++
+
+----
+sudo apt install libmariadb-dev libmariadb-dev-compat -y
+----
+
 
