@@ -1,8 +1,9 @@
 # Membuat Server RAthena
+
 * Apa itu rAthena ?
 
-====
+++++
 <p align= "justify" >
 &nbsp;&nbsp;rAthena adalah proyek sumber terbuka yang meniru Server Ragnarok Online. Proyek ini ditulis dalam bahasa pemrograman C++ dan dikontrol versinya melalui Git. rAthena berjalan pada sebagian besar Sistem Operasi yang umum. Untuk daftar lengkapnya, silakan lihat Persyaratan Sistem.
 </p>
-====
+++++
